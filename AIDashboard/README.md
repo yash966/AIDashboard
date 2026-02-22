@@ -222,13 +222,6 @@ Contributions are welcome! Feel free to open an issue or submit a pull request.
 3. Commit your changes: `git commit -m "Add your feature"`
 4. Push and open a pull request
 
----
-
-## License
-
-MIT License — see [LICENSE](LICENSE) for details.
-
----
 
 ## Acknowledgments
 
