@@ -1,0 +1,88 @@
+quarter,department,category,subcategory,transaction_type,budget,actual,variance,variance_pct,status
+Q1 2024,Admin,Office,Office Supplies,Expense,1756.0,1835.21,79.21,4.51,Over Budget
+Q1 2024,Admin,Professional Services,Accounting & Bookkeeping,Expense,4500.0,4346.93,-153.07,-3.4,Under Budget
+Q1 2024,Admin,Travel,Business Travel,Expense,2259.0,2128.69,-130.31,-5.77,Under Budget
+Q1 2024,Marketing,Advertising,Blog & SEO,Expense,10414.48,12016.91,1602.43,15.39,Over Budget
+Q1 2024,Marketing,Advertising,Digital Ads - Google,Expense,14724.01,16723.73,1999.72,13.58,Over Budget
+Q1 2024,Marketing,Advertising,Digital Ads - LinkedIn,Expense,9809.69,11494.71,1685.02,17.18,Over Budget
+Q1 2024,Marketing,Advertising,Email Marketing,Expense,22824.59,26420.9,3596.31,15.76,Over Budget
+Q1 2024,Marketing,Events,Trade Shows,Expense,7196.0,7823.7,627.7,8.72,Over Budget
+Q1 2024,Operations,COGS,Product Costs,Expense,151178.41,152866.69,1688.28,1.12,Over Budget
+Q1 2024,Operations,COGS,Shipping & Handling,Expense,16442.74,16985.18,542.44,3.3,Over Budget
+Q1 2024,Operations,Equipment,Computers & Hardware,Expense,2447.0,2791.5,344.5,14.08,Over Budget
+Q1 2024,Operations,Infrastructure,Insurance,Expense,6000.0,6000.0,0.0,0.0,On Budget
+Q1 2024,Operations,Infrastructure,Office Rent,Expense,24000.0,24000.0,0.0,0.0,On Budget
+Q1 2024,Operations,Infrastructure,Software Licenses,Expense,24000.0,24012.97,12.97,0.05,Over Budget
+Q1 2024,Operations,Infrastructure,Utilities,Expense,7970.57,8158.61,188.04,2.36,Over Budget
+Q1 2024,Operations,Salaries,Core Team Salaries,Expense,150000.0,150000.0,0.0,0.0,On Budget
+Q1 2024,Operations,Salaries,Payroll Taxes,Expense,27000.0,27000.0,0.0,0.0,On Budget
+Q1 2024,Operations,Salaries,Sales Team Salaries,Expense,30000.0,30000.0,0.0,0.0,On Budget
+Q1 2024,Sales,Revenue,Consulting Services,Income,41357.31,40234.9,-1122.41,-2.71,Below Target
+Q1 2024,Sales,Revenue,Installation Fees,Income,76778.25,79623.89,2845.64,3.71,Above Target
+Q1 2024,Sales,Revenue,Product Sales,Income,404258.54,404409.21,150.67,0.04,Above Target
+Q1 2024,Sales,Revenue,Support Contracts,Income,53381.76,53459.45,77.69,0.15,Above Target
+Q2 2024,Admin,Office,Office Supplies,Expense,1846.0,1957.06,111.06,6.02,Over Budget
+Q2 2024,Admin,Professional Services,Accounting & Bookkeeping,Expense,4500.0,4703.85,203.85,4.53,Over Budget
+Q2 2024,Admin,Travel,Business Travel,Expense,6776.0,5785.22,-990.78,-14.62,Under Budget
+Q2 2024,Marketing,Advertising,Blog & SEO,Expense,8010.85,9222.45,1211.6,15.12,Over Budget
+Q2 2024,Marketing,Advertising,Digital Ads - Google,Expense,24566.24,28065.89,3499.65,14.25,Over Budget
+Q2 2024,Marketing,Advertising,Digital Ads - LinkedIn,Expense,15024.75,17286.75,2262.0,15.06,Over Budget
+Q2 2024,Marketing,Advertising,Email Marketing,Expense,12401.43,13553.51,1152.08,9.29,Over Budget
+Q2 2024,Marketing,Events,Trade Shows,Expense,7579.0,7963.67,384.67,5.08,Over Budget
+Q2 2024,Operations,COGS,Product Costs,Expense,157376.71,158768.65,1391.94,0.88,Over Budget
+Q2 2024,Operations,COGS,Shipping & Handling,Expense,17417.16,17640.96,223.8,1.28,Over Budget
+Q2 2024,Operations,Equipment,Computers & Hardware,Expense,3946.0,3929.14,-16.86,-0.43,Under Budget
+Q2 2024,Operations,Infrastructure,Insurance,Expense,6000.0,6000.0,0.0,0.0,On Budget
+Q2 2024,Operations,Infrastructure,Office Rent,Expense,24000.0,24000.0,0.0,0.0,On Budget
+Q2 2024,Operations,Infrastructure,Software Licenses,Expense,9000.0,8978.74,-21.26,-0.24,Under Budget
+Q2 2024,Operations,Infrastructure,Utilities,Expense,7776.24,8642.32,866.08,11.14,Over Budget
+Q2 2024,Operations,Salaries,Core Team Salaries,Expense,162000.0,162000.0,0.0,0.0,On Budget
+Q2 2024,Operations,Salaries,Payroll Taxes,Expense,27000.0,27000.0,0.0,0.0,On Budget
+Q2 2024,Operations,Salaries,Sales Team Salaries,Expense,30000.0,30000.0,0.0,0.0,On Budget
+Q2 2024,Sales,Revenue,Consulting Services,Income,63104.55,64160.4,1055.85,1.67,Above Target
+Q2 2024,Sales,Revenue,Installation Fees,Income,40121.23,40534.51,413.28,1.03,Above Target
+Q2 2024,Sales,Revenue,Product Sales,Income,414025.95,420022.89,5996.94,1.45,Above Target
+Q2 2024,Sales,Revenue,Support Contracts,Income,70552.93,75314.89,4761.96,6.75,Above Target
+Q3 2024,Admin,Office,Office Supplies,Expense,1444.0,1498.76,54.76,3.79,Over Budget
+Q3 2024,Admin,Professional Services,Accounting & Bookkeeping,Expense,4500.0,4530.4,30.4,0.68,Over Budget
+Q3 2024,Admin,Travel,Business Travel,Expense,4110.0,3492.72,-617.28,-15.02,Under Budget
+Q3 2024,Marketing,Advertising,Blog & SEO,Expense,8956.79,10305.23,1348.44,15.05,Over Budget
+Q3 2024,Marketing,Advertising,Digital Ads - Google,Expense,10586.52,11460.78,874.26,8.26,Over Budget
+Q3 2024,Marketing,Advertising,Digital Ads - LinkedIn,Expense,21161.72,24826.9,3665.18,17.32,Over Budget
+Q3 2024,Marketing,Advertising,Email Marketing,Expense,17905.65,20576.82,2671.17,14.92,Over Budget
+Q3 2024,Marketing,Events,Trade Shows,Expense,5186.0,5692.81,506.81,9.77,Over Budget
+Q3 2024,Operations,COGS,Product Costs,Expense,152130.18,155083.85,2953.67,1.94,Over Budget
+Q3 2024,Operations,COGS,Shipping & Handling,Expense,17237.27,17231.53,-5.74,-0.03,Under Budget
+Q3 2024,Operations,Equipment,Computers & Hardware,Expense,3238.0,3675.5,437.5,13.51,Over Budget
+Q3 2024,Operations,Infrastructure,Insurance,Expense,6000.0,6000.0,0.0,0.0,On Budget
+Q3 2024,Operations,Infrastructure,Office Rent,Expense,24000.0,24000.0,0.0,0.0,On Budget
+Q3 2024,Operations,Infrastructure,Software Licenses,Expense,9000.0,8953.42,-46.58,-0.52,Under Budget
+Q3 2024,Operations,Infrastructure,Utilities,Expense,7655.18,7348.94,-306.24,-4.0,Under Budget
+Q3 2024,Operations,Salaries,Core Team Salaries,Expense,150000.0,150000.0,0.0,0.0,On Budget
+Q3 2024,Operations,Salaries,Payroll Taxes,Expense,27000.0,27000.0,0.0,0.0,On Budget
+Q3 2024,Operations,Salaries,Sales Team Salaries,Expense,30000.0,30000.0,0.0,0.0,On Budget
+Q3 2024,Sales,Revenue,Consulting Services,Income,11248.51,11932.85,684.34,6.08,Above Target
+Q3 2024,Sales,Revenue,Installation Fees,Income,37053.76,38600.88,1547.12,4.18,Above Target
+Q3 2024,Sales,Revenue,Product Sales,Income,408305.39,410274.69,1969.3,0.48,Above Target
+Q3 2024,Sales,Revenue,Support Contracts,Income,122829.8,125298.28,2468.48,2.01,Above Target
+Q4 2024,Admin,Office,Office Supplies,Expense,1241.0,1217.05,-23.95,-1.93,Under Budget
+Q4 2024,Admin,Professional Services,Accounting & Bookkeeping,Expense,4500.0,4466.83,-33.17,-0.74,Under Budget
+Q4 2024,Admin,Travel,Business Travel,Expense,5660.0,4748.67,-911.33,-16.1,Under Budget
+Q4 2024,Marketing,Advertising,Blog & SEO,Expense,23481.93,25381.23,1899.3,8.09,Over Budget
+Q4 2024,Marketing,Advertising,Digital Ads - Google,Expense,17911.21,20756.35,2845.14,15.88,Over Budget
+Q4 2024,Marketing,Advertising,Digital Ads - LinkedIn,Expense,9362.72,10492.66,1129.94,12.07,Over Budget
+Q4 2024,Marketing,Advertising,Email Marketing,Expense,17179.15,19611.14,2431.99,14.16,Over Budget
+Q4 2024,Operations,COGS,Product Costs,Expense,177876.56,179756.03,1879.47,1.06,Over Budget
+Q4 2024,Operations,COGS,Shipping & Handling,Expense,19635.51,19972.88,337.37,1.72,Over Budget
+Q4 2024,Operations,Equipment,Computers & Hardware,Expense,4496.0,4438.85,-57.15,-1.27,Under Budget
+Q4 2024,Operations,Infrastructure,Insurance,Expense,6000.0,6000.0,0.0,0.0,On Budget
+Q4 2024,Operations,Infrastructure,Office Rent,Expense,24000.0,24000.0,0.0,0.0,On Budget
+Q4 2024,Operations,Infrastructure,Software Licenses,Expense,9000.0,8805.92,-194.08,-2.16,Under Budget
+Q4 2024,Operations,Infrastructure,Utilities,Expense,7634.44,7985.62,351.18,4.6,Over Budget
+Q4 2024,Operations,Salaries,Core Team Salaries,Expense,162000.0,162000.0,0.0,0.0,On Budget
+Q4 2024,Operations,Salaries,Payroll Taxes,Expense,27000.0,27000.0,0.0,0.0,On Budget
+Q4 2024,Operations,Salaries,Sales Team Salaries,Expense,30000.0,30000.0,0.0,0.0,On Budget
+Q4 2024,Sales,Revenue,Consulting Services,Income,77449.31,79470.64,2021.33,2.61,Above Target
+Q4 2024,Sales,Revenue,Installation Fees,Income,36115.38,34527.23,-1588.15,-4.4,Below Target
+Q4 2024,Sales,Revenue,Product Sales,Income,465054.79,475545.08,10490.29,2.26,Above Target
+Q4 2024,Sales,Revenue,Support Contracts,Income,89221.95,89807.13,585.18,0.66,Above Target
